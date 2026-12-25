@@ -504,6 +504,8 @@
 
 ## Go 
 
+- [cue-lang/cue](https://github.com/cue-lang/cue) - The home of the CUE language! Validate and define text-based and dynamic configuration
+- [junwen-lu/gh-prloop](https://github.com/junwen-lu/gh-prloop) - Give your AI assistant the reviews, code changes and check results it needs to follow your work on GitHub or GitLab. Read-only by default.
 - [noborus/ov](https://github.com/noborus/ov) - 🎑Feature-rich terminal-based text viewer.  It is a so-called terminal pager.
 - [junegunn/fzf](https://github.com/junegunn/fzf) - :cherry_blossom: A command-line fuzzy finder
 - [e2b-dev/runtime](https://github.com/e2b-dev/runtime) - The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.
@@ -524,7 +526,7 @@
 - [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) - One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.
 - [egoist/mygo-music](https://github.com/egoist/mygo-music) - A native music player you extend with plugins
 - [MikkoParkkola/trvl](https://github.com/MikkoParkkola/trvl) - Travel MCP server + CLI for AI assistants — flights, hotels, trains, cars, ferries, price alerts. No API keys, single Go binary. 1 smart MCP tool + 66 aliases (98.9% smaller tools/list). Works with Cl
-- [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) - Fast, full-featured and native music player for Local Music, YouTube Music and Spotify on Android, iOS, macOS, Windows and Linux with No-ads, MCP, Podcasts, Song Identifier, Navidrome/Jellyfin, Synced
+- [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) - Fast and native UI music player for YouTube Music and Spotify on Android, iOS, macOS, Windows and Linux with No-ads, MCP, Podcasts, Song Identifier, Navidrome/Jellyfin, Synced Karaoke Lyrics, 47 Langu
 - [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
 - [lubaxe/glovebox](https://github.com/lubaxe/glovebox) - TeslaCam and Sentry Mode backup to your own NAS, from a Raspberry Pi Zero 2 W in your glovebox. No cloud, no subscription.
 - [amir20/dozzle](https://github.com/amir20/dozzle) - Realtime log viewer for containers.  Supports Docker, Swarm and K8s.
@@ -782,6 +784,7 @@
 
 ## HTML 
 
+- [avifenesh/efficiency-game](https://github.com/avifenesh/efficiency-game) - 
 - [vercel/geist-font](https://github.com/vercel/geist-font) - 
 - [GoogleCloudPlatform/open-knowledge-format](https://github.com/GoogleCloudPlatform/open-knowledge-format) - 
 - [LEnc95/games.aiandsons.io](https://github.com/LEnc95/games.aiandsons.io) - Cade's Games by Ai and Sons: a browser arcade with shared-screen Party Mode, classroom tools, and a Firebase-backed account system.
@@ -1516,6 +1519,7 @@
 
 ## Python 
 
+- [toolleeo/awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv) - The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files
 - [athenaforhermes/athena](https://github.com/athenaforhermes/athena) - The local AI-app store for Hermes: install, run and stop AI apps natively inside Hermes Desktop.
 - [relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop) - Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents
 - [Thibault-GILLARD/box2boxcam-football-vision](https://github.com/Thibault-GILLARD/box2boxcam-football-vision) - Turn an iPhone on a phone gimbal into the cameraman of your amateur football match: open ball-detection model, dataset and camera benchmark
@@ -1622,7 +1626,7 @@
 - [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) - MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use th
 - [twelvedata/mcp](https://github.com/twelvedata/mcp) - Twelve Data MCP (Model Context Protocol) Server provides seamless, real-time access to financial market data via WebSocket, enabling reliable streaming of price quotes, market metrics, and events dire
 - [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) - An MCP server for Massive.com Financial Market Data
-- [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) - Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.
+- [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) - Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical analysis, track a portfolio, and backtest tra
 - [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) - Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs
 - [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) - CLI MCP package manager & registry for all platforms and all clients. Search & configure MCP servers. Advanced Router & Profile features.
 - [Bittu5134/ORV-Reader](https://github.com/Bittu5134/ORV-Reader) - A web-publishing platform that compiles Markdown into fast static pages and EPUBs. Built to be clean and lightweight way to read stuff on slow connections.
@@ -1696,7 +1700,7 @@
 - [litestar-org/api-performance-tests](https://github.com/litestar-org/api-performance-tests) - Benchmarking Litestar vs other ASGI API framework
 - [emmett-framework/granian](https://github.com/emmett-framework/granian) - A Rust HTTP server for Python applications
 - [litestar-org/litestar-fullstack](https://github.com/litestar-org/litestar-fullstack) - Litestar Fullstack Reference Application with React, Vite, SQLAlchemy, Docker, Task Queues, and more!
-- [litestar-org/litestar](https://github.com/litestar-org/litestar) - Light, flexible and extensible ASGI framework | Built to scale
+- [litestar-org/litestar](https://github.com/litestar-org/litestar) - the light, flexible, and extensible ASGI framework built to scale
 - [litestar-org/advanced-alchemy](https://github.com/litestar-org/advanced-alchemy) - A carefully crafted, thoroughly tested, optimized companion library for SQLAlchemy
 - [tobymao/sqlglot](https://github.com/tobymao/sqlglot) - Python SQL Parser and Transpiler
 - [Canner/WrenAI](https://github.com/Canner/WrenAI) - GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data s
@@ -1907,6 +1911,8 @@
 
 ## Rust 
 
+- [tyrus-lang/tyrus](https://github.com/tyrus-lang/tyrus) - Tyrus. A programming language made for devs. TypeScript syntax. Rust semantics.
+- [2bc4/twitch-hls-client](https://github.com/2bc4/twitch-hls-client) - Minimal CLI client for watching Twitch streams
 - [wasmCloud/wasmCloud](https://github.com/wasmCloud/wasmCloud) - wasmCloud is an open source Cloud Native Computing Foundation (CNCF) project that enables teams to build, manage, and scale polyglot apps across any cloud, K8s, or edge.
 - [sharkdp/hexyl](https://github.com/sharkdp/hexyl) - A command-line hex viewer
 - [dbt-labs/dbt-charts](https://github.com/dbt-labs/dbt-charts) - Declarative YAML around SQL for dbt-native dashboards: easy for agents to write, easy for humans to audit.
@@ -1968,7 +1974,7 @@
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.
 - [tsrx-org/oxc](https://github.com/tsrx-org/oxc) - Use TSRX with the full OXC / Vite toolchain
 - [libjxl/jxl-rs](https://github.com/libjxl/jxl-rs) - 
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [yc-duan/fastctx](https://github.com/yc-duan/fastctx) - Fast, context-efficient repository tools for AI agents (MCP)
 - [aubepkg/aube](https://github.com/aubepkg/aube) - A fast Node.js package manager
 - [pablospe/worktrunk-sync](https://github.com/pablospe/worktrunk-sync) - wt sync — rebase stacked worktree branches in dependency order
@@ -2201,7 +2207,7 @@
 - [lancedb/lancedb](https://github.com/lancedb/lancedb) - Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.
 - [tsonglew/dutis](https://github.com/tsonglew/dutis) - macOS default app manager for files and URL schemes, with a CLI, MCP server, and agent skills
 - [rust-minidump/rust-minidump](https://github.com/rust-minidump/rust-minidump) - Type definitions, parsing, and analysis for the minidump file format.
-- [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.
+- [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, Agent.  — rebuilt from scratch. Unified architecture on your S3.
 - [supabase/edge-runtime](https://github.com/supabase/edge-runtime) - A server based on Deno runtime, capable of running JavaScript, TypeScript, and WASM services.
 - [risingwavelabs/risingwave](https://github.com/risingwavelabs/risingwave) - Event streaming platform for agentic AI. Continuously ingest, transform, and serve event streams in real time, at scale.
 - [prefix-dev/pixi](https://github.com/prefix-dev/pixi) - Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem.
@@ -3516,6 +3522,7 @@
 
 ## Zig 
 
+- [MrTangLuyao/sniplite](https://github.com/MrTangLuyao/sniplite) - Ultra-light, blazing-fast screenshot and pin tool
 - [tenderlove/zruby](https://github.com/tenderlove/zruby) - A Ruby implementation in Zig
 - [clojurewasm/ClojureWasm](https://github.com/clojurewasm/ClojureWasm) - A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.
 - [vercel-labs/fx](https://github.com/vercel-labs/fx) - Unix like coding agent
